@@ -1,1 +1,1 @@
-# cabina wxt
+# cabina-wxt
